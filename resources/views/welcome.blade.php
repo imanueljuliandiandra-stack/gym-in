@@ -1889,7 +1889,7 @@
             </div>
 
             <h2 class="section-title">
-                YOUR kontol.<br>
+                YOUR JOURNEY.<br>
                 <span>FOUR SIMPLE STEPS.</span>
             </h2>
 
